@@ -8,6 +8,20 @@
             }
         },
         {
+            "path": "pages/register/player/index",
+            "style": {
+                "navigationBarTitleText": "打手注册",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/register/boss/index",
+            "style": {
+                "navigationBarTitleText": "老板注册",
+                "navigationStyle": "custom"
+            }
+        },
+        {
             "path": "pages/register/register",
             "style": {
                 "navigationBarTitleText": "注册",
