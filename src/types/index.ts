@@ -158,3 +158,74 @@ export interface PlatformCommissionConfig {
   updateTime: string
   description?: string
 }
+
+export interface WalletInfo {
+  id: string
+  userId: string
+  balance: number
+  deposit: number
+  frozenDeposit: number
+  totalEarnings: number
+  totalWithdrawn: number
+  createTime: string
+  updateTime: string
+}
+
+export interface EarningRecord {
+  id: string
+  userId: string
+  orderId: string
+  orderNo: string
+  orderTitle: string
+  amount: number
+  commissionRate: number
+  commissionAmount: number
+  type: 'order_earnings' | 'withdraw' | 'deposit' | 'refund' | 'bonus'
+  status: 'pending' | 'completed' | 'failed'
+  description: string
+  createTime: string
+  studioName?: string
+  gameType?: string
+}
+
+export interface WithdrawRecord {
+  id: string
+  userId: string
+  orderId: string
+  amount: number
+  fee: number
+  actualAmount: number
+  type: 'balance' | 'deposit'
+  status: 'pending' | 'processing' | 'success' | 'failed'
+  bankName?: string
+  bankAccount?: string
+  bankAccountName?: string
+  rejectReason?: string
+  createTime: string
+  processTime?: string
+  completeTime?: string
+}
+
+export interface WithdrawApplyParams {
+  amount: number
+  type: 'balance' | 'deposit'
+  bankName: string
+  bankAccount: string
+  bankAccountName: string
+}
+
+export interface WalletTransactionParams {
+  page?: number
+  pageSize?: number
+  type?: 'order_earnings' | 'withdraw' | 'deposit' | 'refund' | 'bonus'
+  status?: 'pending' | 'completed' | 'failed'
+  startDate?: string
+  endDate?: string
+}
+
+export interface WithdrawListParams {
+  page?: number
+  pageSize?: number
+  status?: 'pending' | 'processing' | 'success' | 'failed'
+  type?: 'balance' | 'deposit'
+}

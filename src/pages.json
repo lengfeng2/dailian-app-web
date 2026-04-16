@@ -70,6 +70,27 @@
             "style": {
                 "navigationBarTitleText": "我的"
             }
+        },
+        {
+            "path": "pages/player/earnings/index",
+            "style": {
+                "navigationBarTitleText": "收入明细",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/player/wallet/index",
+            "style": {
+                "navigationBarTitleText": "我的钱包",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/player/studio-info/index",
+            "style": {
+                "navigationBarTitleText": "所属工作室",
+                "navigationStyle": "custom"
+            }
         }
     ],
     "globalStyle": {

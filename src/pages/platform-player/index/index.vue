@@ -41,6 +41,24 @@
       </view>
     </view>
 
+    <view class="action-grid">
+      <view class="action-card" @click="goEarnings">
+        <view class="action-icon earnings">
+          <u-icon name="account" color="#4CAF50" size="48"></u-icon>
+        </view>
+        <text class="action-title">收入明细</text>
+        <text class="action-desc">查看订单收入记录</text>
+      </view>
+
+      <view class="action-card" @click="goWallet">
+        <view class="action-icon wallet">
+          <u-icon name="wallet" color="#2979FF" size="48"></u-icon>
+        </view>
+        <text class="action-title">押金提现</text>
+        <text class="action-desc">管理押金和余额</text>
+      </view>
+    </view>
+
     <view class="tabs">
       <view 
         class="tab-item" 
@@ -194,6 +212,18 @@ const goOrderDetail = (id: string) => {
   })
 }
 
+const goEarnings = () => {
+  uni.navigateTo({
+    url: '/pages/player/earnings/index'
+  })
+}
+
+const goWallet = () => {
+  uni.navigateTo({
+    url: '/pages/player/wallet/index'
+  })
+}
+
 const getStatusText = (status: string) => {
   const statusMap: Record<string, string> = {
     pending: '待接单',
@@ -337,6 +367,54 @@ const getStatusText = (status: string) => {
 
 .stats-label {
   font-size: 24rpx;
+  color: #999;
+}
+
+.action-grid {
+  padding: 0 32rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24rpx;
+  margin-bottom: 32rpx;
+}
+
+.action-card {
+  width: calc(50% - 12rpx);
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.action-icon {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+
+  &.earnings {
+    background: rgba(76, 175, 80, 0.1);
+  }
+
+  &.wallet {
+    background: rgba(41, 121, 255, 0.1);
+  }
+}
+
+.action-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.action-desc {
+  font-size: 22rpx;
   color: #999;
 }
 
