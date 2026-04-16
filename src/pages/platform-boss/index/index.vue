@@ -101,7 +101,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onLoad } from 'vue'
+import { ref } from 'vue'
+import { onLoad } from '@dcloudio/uni-app'
 import { useUserStore } from '@/store/modules/user'
 import orderApi from '@/api/order'
 import type { Order, PlayerProfile } from '@/types'

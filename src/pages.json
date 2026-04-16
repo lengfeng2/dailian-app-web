@@ -8,6 +8,20 @@
             }
         },
         {
+            "path": "pages/register/player/index",
+            "style": {
+                "navigationBarTitleText": "打手注册",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/register/boss/index",
+            "style": {
+                "navigationBarTitleText": "老板注册",
+                "navigationStyle": "custom"
+            }
+        },
+        {
             "path": "pages/register/register",
             "style": {
                 "navigationBarTitleText": "注册",
@@ -55,6 +69,27 @@
             "path": "pages/mine/index/index",
             "style": {
                 "navigationBarTitleText": "我的"
+            }
+        },
+        {
+            "path": "pages/player/earnings/index",
+            "style": {
+                "navigationBarTitleText": "收入明细",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/player/wallet/index",
+            "style": {
+                "navigationBarTitleText": "我的钱包",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/player/studio-info/index",
+            "style": {
+                "navigationBarTitleText": "所属工作室",
+                "navigationStyle": "custom"
             }
         }
     ],

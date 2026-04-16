@@ -66,6 +66,32 @@
       </view>
     </view>
 
+    <view class="action-grid">
+      <view class="action-card" @click="goEarnings">
+        <view class="action-icon earnings">
+          <u-icon name="account" color="#4CAF50" size="48"></u-icon>
+        </view>
+        <text class="action-title">收入明细</text>
+        <text class="action-desc">查看订单收入记录</text>
+      </view>
+
+      <view class="action-card" @click="goWallet">
+        <view class="action-icon wallet">
+          <u-icon name="wallet" color="#2979FF" size="48"></u-icon>
+        </view>
+        <text class="action-title">押金提现</text>
+        <text class="action-desc">管理押金和余额</text>
+      </view>
+
+      <view class="action-card" @click="goStudioInfo">
+        <view class="action-icon studio">
+          <u-icon name="home" color="#9C27B0" size="48"></u-icon>
+        </view>
+        <text class="action-title">工作室</text>
+        <text class="action-desc">查看所属工作室</text>
+      </view>
+    </view>
+
     <view class="tabs">
       <view 
         class="tab-item" 
@@ -139,7 +165,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, reactive, onLoad } from 'vue'
+import { ref, reactive } from 'vue'
+import { onLoad } from '@dcloudio/uni-app'
 import { useUserStore } from '@/store/modules/user'
 import studioApi from '@/api/studio'
 import orderApi from '@/api/order'
@@ -261,6 +288,24 @@ const goInvitations = () => {
 const goOrderDetail = (id: string) => {
   uni.navigateTo({
     url: `/pages/order-detail/order-detail?id=${id}`
+  })
+}
+
+const goEarnings = () => {
+  uni.navigateTo({
+    url: '/pages/player/earnings/index'
+  })
+}
+
+const goWallet = () => {
+  uni.navigateTo({
+    url: '/pages/player/wallet/index'
+  })
+}
+
+const goStudioInfo = () => {
+  uni.navigateTo({
+    url: '/pages/player/studio-info/index'
   })
 }
 
@@ -512,6 +557,58 @@ const getStatusText = (status: string) => {
 
 .stats-label {
   font-size: 24rpx;
+  color: #999;
+}
+
+.action-grid {
+  padding: 0 32rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24rpx;
+  margin-bottom: 32rpx;
+}
+
+.action-card {
+  width: calc(50% - 12rpx);
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.action-icon {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+
+  &.earnings {
+    background: rgba(76, 175, 80, 0.1);
+  }
+
+  &.wallet {
+    background: rgba(41, 121, 255, 0.1);
+  }
+
+  &.studio {
+    background: rgba(156, 39, 176, 0.1);
+  }
+}
+
+.action-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.action-desc {
+  font-size: 22rpx;
   color: #999;
 }
 
