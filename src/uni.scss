@@ -1,0 +1,601 @@
+$u-primary: #2979FF;
+$u-primary-dark: #2568D8;
+$u-primary-light: #64B5F6;
+$u-primary-disabled: #90CAF9;
+$u-warning: #FF9800;
+$u-warning-dark: #F57C00;
+$u-warning-light: #FFE0B2;
+$u-warning-disabled: #FFE0B2;
+$u-success: #4CAF50;
+$u-success-dark: #388E3C;
+$u-success-light: #C8E6C9;
+$u-success-disabled: #C8E6C9;
+$u-error: #F44336;
+$u-error-dark: #D32F2F;
+$u-error-light: #FFCDD2;
+$u-error-disabled: #FFCDD2;
+$u-info: #909399;
+$u-info-dark: #616161;
+$u-info-light: #E0E0E0;
+$u-info-disabled: #E0E0E0;
+$u-page-bg-color: #f5f5f5;
+
+$u-main-color: #303133;
+$u-content-color: #606266;
+$u-tips-color: #909399;
+$u-light-color: #c0c4cc;
+$u-border-color: #e4e7ed;
+
+$u-font-size-xs: 20rpx;
+$u-font-size-sm: 24rpx;
+$u-font-size-base: 28rpx;
+$u-font-size-md: 30rpx;
+$u-font-size-lg: 32rpx;
+$u-font-size-xl: 36rpx;
+$u-font-size-xxl: 44rpx;
+$u-font-size-pixel: 1px;
+
+$u-border-radius-sm: 8rpx;
+$u-border-radius-base: 12rpx;
+$u-border-radius-lg: 20rpx;
+$u-border-radius-xl: 32rpx;
+
+$u-spacing-row-sm: 10rpx;
+$u-spacing-row-base: 20rpx;
+$u-spacing-row-lg: 30rpx;
+$u-spacing-col-sm: 8rpx;
+$u-spacing-col-base: 16rpx;
+$u-spacing-col-lg: 24rpx;
+
+$u-mask-color: rgba(0, 0, 0, 0.6);
+
+$u-navbar-height: 44px;
+$u-status-bar-height: var(--status-bar-height);
+
+$u-line-height: 1.8;
+$u-active-color: #f5f5f5;
+$u-hover-class: u-hover-class;
+
+$u-form-item-padding-bottom: 30rpx;
+$u-form-item-margin-bottom: 30rpx;
+$u-form-item-label-width: 170rpx;
+$u-form-item-label-color: #303133;
+$u-form-item-label-size: 28rpx;
+$u-form-item-label-margin-right: 30rpx;
+$u-form-item-asterisk-color: #F56C6C;
+$u-form-item-asterisk-size: 24rpx;
+
+$u-input-color: #303133;
+$u-input-disabled-color: #c0c4cc;
+$u-input-icon-size: 40rpx;
+$u-input-icon-color: #c0c4cc;
+$u-input-height: 70rpx;
+$u-input-maxlength: 140;
+
+$u-textarea-maxlength: 500;
+$u-textarea-height: 200rpx;
+$u-textarea-count: true;
+
+$u-button-type: info;
+$u-button-size: normal;
+$u-button-text: '按钮';
+$u-button-height: 88rpx;
+$u-button-radius: 8rpx;
+$u-button-border-width: 2rpx;
+$u-button-large-height: 96rpx;
+$u-button-normal-height: 88rpx;
+$u-button-small-height: 64rpx;
+$u-button-mini-height: 48rpx;
+$u-button-plain-opacity: 0.2;
+$u-button-haptic-feedback: true;
+
+$u-icon-size: 32rpx;
+$u-icon-color: #606266;
+$u-icon-hover-opacity: 0.7;
+
+$u-gap-bg-color: #f3f4f6;
+$u-gap-height: 20rpx;
+$u-gap-margin: 0;
+
+$u-cell-item-bg-color: #ffffff;
+$u-cell-item-height: 100rpx;
+$u-cell-item-title-size: 28rpx;
+$u-cell-item-title-color: #303133;
+$u-cell-item-value-size: 26rpx;
+$u-cell-item-value-color: #909399;
+$u-cell-item-icon-size: 32rpx;
+$u-cell-item-right-icon-size: 26rpx;
+$u-cell-item-right-icon-color: #c0c4cc;
+$u-cell-item-arrow-color: #c0c4cc;
+$u-cell-item-padding: 30rpx;
+$u-cell-item-border-bottom: 2rpx;
+$u-cell-item-border-color: #ebedf0;
+$u-cell-item-hover-bg-color: #f5f5f5;
+$u-cell-item-required-color: #fa3534;
+
+$u-checkbox-active-color: #2979FF;
+$u-checkbox-inactive-color: #c8c9cc;
+$u-checkbox-disabled-color: #c8c9cc;
+$u-checkbox-size: 34rpx;
+$u-checkbox-label-size: 28rpx;
+$u-checkbox-label-color: #303133;
+$u-checkbox-label-disabled-color: #c0c4cc;
+$u-checkbox-icon-size: 36rpx;
+$u-checkbox-label-margin: 12rpx;
+$u-checkbox-shape: square;
+
+$u-radio-active-color: #2979FF;
+$u-radio-inactive-color: #c8c9cc;
+$u-radio-disabled-color: #c8c9cc;
+$u-radio-size: 34rpx;
+$u-radio-label-size: 28rpx;
+$u-radio-label-color: #303133;
+$u-radio-label-disabled-color: #c0c4cc;
+$u-radio-icon-size: 40rpx;
+$u-radio-label-margin: 12rpx;
+
+$u-switch-inactive-color: #ffffff;
+$u-switch-active-color: #2979FF;
+$u-switch-inactive-bg-color: #c0c4cc;
+$u-switch-active-bg-color: #2979FF;
+$u-switch-size: 50rpx;
+
+$u-tabs-item-height: 80rpx;
+$u-tabs-item-bg-color: #ffffff;
+$u-tabs-active-color: #2979FF;
+$u-tabs-inactive-color: #606266;
+$u-tabs-item-font-size: 28rpx;
+$u-tabs-item-active-font-size: 32rpx;
+$u-tabs-item-font-bold: true;
+$u-tabs-bar-height: 6rpx;
+$u-tabs-bar-width: 40rpx;
+$u-tabs-bar-bg-color: #2979FF;
+$u-tabs-bar-radius: 6rpx;
+$u-tabs-bottom-border-color: #e4e7ed;
+
+$u-tag-type: primary;
+$u-tag-disabled: false;
+$u-tag-size: normal;
+$u-tag-text: '标签';
+$u-tag-bg-color: transparent;
+$u-tag-color: #2979FF;
+$u-tag-border-color: #2979FF;
+$u-tag-border-width: 2rpx;
+$u-tag-height: 48rpx;
+$u-tag-large-height: 56rpx;
+$u-tag-small-height: 40rpx;
+$u-tag-mini-height: 32rpx;
+$u-tag-radius: 6rpx;
+
+$u-badge-count: 99;
+$u-badge-overflow-count: 99;
+$u-badge-is-zero: false;
+$u-badge-show-zero: false;
+$u-badge-type: error;
+$u-badge-show: true;
+$u-badge-value: '';
+$u-badge-max: 999;
+$u-badge-is-dot: false;
+$u-badge-bg-color: '';
+$u-badge-color: '';
+$u-badge-shape: circle;
+$u-badge-size: default;
+$u-badge-inverted: false;
+$u-badge-number-type: overflow;
+
+$u-loading-color: #c8c9cc;
+$u-loading-size: 32rpx;
+$u-loading-mode: spinner;
+$u-loading-duration: 2000;
+
+$u-line-color: #e4e7ed;
+$u-line-length: 30rpx;
+
+$u-overlay-z-index: 10070;
+$u-overlay-duration: 300;
+$u-overlay-opacity: 0.5;
+
+$u-toast-position: center;
+$u-toast-type: text;
+$u-toast-message: '提示信息';
+$u-toast-icon: loading;
+$u-toast-duration: 2000;
+$u-toast-mask: false;
+$u-toast-z-index: 10090;
+$u-toast-timing-function: ease-in-out;
+$u-toast-bg-color: rgba(0, 0, 0, 0.8);
+
+$u-navbar-bg-color: #ffffff;
+$u-navbar-placeholder: false;
+$u-navbar-fixed: true;
+$u-navbar-border-bottom: false;
+$u-navbar-left-icon-size: 44rpx;
+$u-navbar-left-icon-width: 60rpx;
+$u-navbar-title-color: #303133;
+$u-navbar-title-width: 60%;
+$u-navbar-title-size: 32rpx;
+
+$u-status-bar-bg-color: transparent;
+
+$u-loadmore-status: loadmore;
+$u-loadmore-icon-type: circular;
+$u-loadmore-loading-text: 'loading...';
+$u-loadmore-loadmore-text: 'loadmore';
+$u-loadmore-nomore-text: 'no more';
+$u-loadmore-loading-color: #808080;
+$u-loadmore-loading-size: 32rpx;
+$u-loadmore-line: false;
+$u-loadmore-bg-color: #ffffff;
+$u-loadmore-color: #808080;
+$u-loadmore-font-size: 28rpx;
+$u-loadmore-icon-size: 32rpx;
+
+$u-list-padding: 24rpx;
+$u-list-item-padding: 24rpx;
+
+$u-alert-type: warning;
+$u-alert-title: '';
+$u-alert-description: '';
+$u-alert-closable: false;
+$u-alert-show-icon: false;
+$u-alert-effect: light;
+$u-alert-center: false;
+
+$u-avatar-size: 64rpx;
+$u-avatar-shape: circle;
+$u-avatar-text-mode: default;
+$u-avatar-bg-color: #c0c4cc;
+$u-avatar-color: #ffffff;
+$u-avatar-font-size: 26rpx;
+$u-avatar-index: 0;
+$u-avatar-gap: 10rpx;
+
+$u-code-input-maxlength: 6;
+$u-code-input-size: 80rpx;
+$u-code-input-keyboard-type: number;
+$u-code-input-color: #606266;
+$u-code-input-font-size: 32rpx;
+$u-code-input-gap: 16rpx;
+$u-code-input-border-color: #c0c4cc;
+$u-code-input-hairline: true;
+$u-code-input-disabled-color: #c0c4cc;
+
+$u-collapse-item-border-bottom: true;
+$u-collapse-item-title-size: 28rpx;
+$u-collapse-item-title-color: #303133;
+$u-collapse-item-value-color: #909399;
+$u-collapse-item-value-size: 28rpx;
+$u-collapse-item-label-size: 26rpx;
+$u-collapse-item-label-color: #909399;
+$u-collapse-item-arrow-color: #c0c4cc;
+$u-collapse-item-disabled-color: #c0c4cc;
+
+$u-count-down-color: #303133;
+$u-count-down-font-size: 24rpx;
+$u-count-down-format: 'HH:mm:ss';
+$u-count-down-auto-start: true;
+$u-count-down-millisecond: false;
+
+$u-count-up-start-val: 0;
+$u-count-up-end-val: 0;
+$u-count-up-duration: 2;
+$u-count-up-autoplay: true;
+$u-count-up-decimals: 0;
+$u-count-up-use-grouping: false;
+$u-count-up-separator: ',';
+$u-count-up-decimal: '.';
+$u-count-up-color: #303133;
+$u-count-up-font-size: 24rpx;
+$u-count-up-font-bold: false;
+
+$u-divider-dashed: false;
+$u-divider-hairline: true;
+$u-divider-text-position: center;
+$u-divider-color: #909399;
+$u-divider-border-color: #dcdfe6;
+$u-divider-font-size: 26rpx;
+$u-divider-bg-color: #ffffff;
+
+$u-dropdown-menu-active-color: #2979FF;
+$u-dropdown-menu-inactive-color: #606266;
+$u-dropdown-menu-close-on-click-outside: true;
+$u-dropdown-menu-close-on-click-item: true;
+$u-dropdown-menu-duration: 300;
+$u-dropdown-menu-overlay: true;
+$u-dropdown-menu-z-index: 10075;
+
+$u-empty-icon: empty;
+$u-empty-text: 'no data';
+$u-empty-icon-color: #c0c4cc;
+$u-empty-text-color: #909399;
+$u-empty-text-size: 28rpx;
+$u-empty-icon-size: 120rpx;
+$u-empty-margin-top: 0;
+$u-empty-margin-bottom: 0;
+
+$u-fab-pattern: button;
+$u-fab-horizontal: right;
+$u-fab-vertical: bottom;
+$u-fab-direction: top;
+$u-fab-popover: false;
+$u-fab-inactive-color: #2979FF;
+$u-fab-active-color: #303133;
+$u-fab-z-index: 999;
+$u-fab-spacing: 24rpx;
+$u-fab-pop-radius: 56rpx;
+
+$u-grid-column: 4;
+$u-grid-border: true;
+$u-grid-align: center;
+$u-grid-hover: true;
+$u-grid-square: false;
+$u-grid-bg-color: #ffffff;
+
+$u-link-color: #606266;
+$u-link-font-size: 28rpx;
+$u-link-underline: false;
+$u-link-line-through: false;
+$u-link-hover-color: '';
+$u-link-disabled: false;
+$u-link-disabled-color: #c0c4cc;
+
+$u-modal-z-index: 10075;
+$u-modal-title-size: 32rpx;
+$u-modal-title-color: #303133;
+$u-modal-content-size: 28rpx;
+$u-modal-content-color: #606266;
+$u-modal-confirm-text: 'confirm';
+$u-modal-cancel-text: 'cancel';
+$u-modal-confirm-color: #2979FF;
+$u-modal-cancel-color: #606266;
+$u-modal-confirm-font-size: 32rpx;
+$u-modal-cancel-font-size: 32rpx;
+$u-modal-border-radius: 24rpx;
+
+$u-navbar-back-icon-text: 'back';
+$u-navbar-back-icon-color: #303133;
+$u-navbar-back-icon-size: 44rpx;
+
+$u-notice-bar-speed: 80;
+$u-notice-bar-color: #ff976a;
+$u-notice-bar-bg-color: #fffbe8;
+$u-notice-bar-scrollable: true;
+$u-notice-bar-mode: '';
+$u-notice-bar-font-size: 26rpx;
+$u-notice-bar-duration: 2000;
+$u-notice-bar-round: 4rpx;
+$u-notice-bar-left-icon: volume;
+
+$u-number-keyboard-mode: number;
+$u-number-keyboard-tooltip: true;
+$u-number-keyboard-z-index: 10075;
+$u-number-keyboard-close-btn-text: 'done';
+$u-number-keyboard-confirm-text: 'confirm';
+
+$u-number-box-value: 1;
+$u-number-box-min: 1;
+$u-number-box-max: 10000;
+$u-number-box-step: 1;
+$u-number-box-color: #ffffff;
+$u-number-box-bg-color: #2979FF;
+$u-number-box-input-width: 70rpx;
+$u-number-box-input-height: 52rpx;
+$u-number-box-input-bg-color: #f5f5f5;
+$u-number-box-size: 32rpx;
+$u-number-box-disabled: false;
+$u-number-box-disabled-input: false;
+$u-number-box-disabled-minus: false;
+$u-number-box-disabled-plus: false;
+$u-number-box-border-radius: 6rpx;
+$u-number-box-async-change: false;
+
+$u-picker-visible: false;
+$u-picker-show-toolbar: true;
+$u-picker-title: 'please select';
+$u-picker-confirm-text: 'confirm';
+$u-picker-cancel-text: 'cancel';
+$u-picker-close-on-click-mask: true;
+$u-picker-close-on-click-overlay: true;
+$u-picker-z-index: 10075;
+$u-picker-safe-area-inset-bottom: true;
+$u-picker-loading: false;
+$u-picker-loading-color: #909399;
+$u-picker-item-height: 88rpx;
+$u-picker-immediate-change: false;
+$u-picker-cancel-color: #606266;
+$u-picker-confirm-color: #2979FF;
+$u-picker-cancel-size: 32rpx;
+$u-picker-confirm-size: 32rpx;
+$u-picker-title-size: 32rpx;
+$u-picker-title-color: #606266;
+
+$u-picker-view-item-height: 88rpx;
+$u-picker-view-immediate-change: false;
+
+$u-popup-center: true;
+$u-popup-mode: center;
+$u-popup-round: 0;
+$u-popup-close-on-click-mask: true;
+$u-popup-close-on-click-overlay: true;
+$u-popup-mask: true;
+$u-popup-duration: 300;
+$u-popup-safe-area-inset-bottom: false;
+$u-popup-safe-area-inset-top: false;
+$u-popup-z-index: 10075;
+$u-popup-zoom: true;
+$u-popup-bg-color: #ffffff;
+
+$u-progress-active-color: #2979FF;
+$u-progress-inactive-color: #ececec;
+$u-progress-percentage: 0;
+$u-progress-show-percent: false;
+$u-progress-height: 12rpx;
+$u-progress-stroke-width: 12rpx;
+$u-progress-bar-bg-color: #ebedf0;
+
+$u-radio-group-direction: row;
+
+$u-rate-count: 5;
+$u-rate-min-count: 0;
+$u-rate-size: 36rpx;
+$u-rate-inactive-color: #c8c9cc;
+$u-rate-active-color: #fa3534;
+$u-rate-gutter: 10rpx;
+$u-rate-min-disabled: false;
+$u-rate-touchable: true;
+$u-rate-allow-half: false;
+$u-rate-disabled-color: #c8c9cc;
+
+$u-read-more-content: '';
+$u-read-more-expand: false;
+$u-read-more-fold-text: 'fold';
+$u-read-more-unfold-text: 'expand';
+$u-read-more-row-height: 56rpx;
+$u-read-more-total-rows: 3;
+$u-read-more-text-color: #2979FF;
+$u-read-more-font-size: 28rpx;
+$u-read-more-touchable: true;
+
+$u-result-type: info;
+$u-result-title: '';
+$u-result-sub-title: '';
+$u-result-icon-size: 128rpx;
+$u-result-title-size: 36rpx;
+$u-result-sub-title-size: 28rpx;
+$u-result-title-color: #606266;
+$u-result-sub-title-color: #909399;
+
+$u-search-bg-color: #f5f5f5;
+$u-search-placeholder: 'please enter search keywords';
+$u-search-shape: square;
+$u-search-show-action: false;
+$u-search-action-text: 'search';
+$u-search-bg-color-active: #ffffff;
+$u-search-focus: false;
+$u-search-search-icon-color: #c8c9cc;
+$u-search-search-icon-size: 32rpx;
+$u-search-input-align: left;
+$u-search-input-color: #303133;
+$u-search-maxlength: -1;
+$u-search-clear-btn: auto;
+$u-search-auto-height: false;
+$u-search-border-bottom: false;
+$u-search-height: 68rpx;
+$u-search-margin: 0;
+$u-search-radius: 4rpx;
+$u-search-value: '';
+$u-search-keyboard-type: text;
+$u-search-clearabled: true;
+
+$u-search-box-show-action: false;
+$u-search-box-action-text: 'search';
+$u-search-box-action-color: #303131;
+$u-search-box-action-size: 32rpx;
+
+$u-section-title-title: '';
+$u-section-title-sub-title: '';
+$u-section-title-type: circle;
+$u-section-title-font-size: 30rpx;
+$u-section-title-font-bold: true;
+$u-section-title-color: #303133;
+$u-section-title-sub-color: #909399;
+$u-section-title-margin: 0;
+$u-section-title-padding: 0;
+$u-section-title-height: 70rpx;
+$u-section-title-show-right: false;
+$u-section-title-right-text: 'more';
+$u-section-title-right-color: #909399;
+$u-section-title-right-icon: arrow-right;
+$u-section-title-right-icon-size: 24rpx;
+$u-section-title-right-size: 24rpx;
+
+$u-skeleton-rows: 0;
+$u-skeleton-title: true;
+$u-skeleton-title-width: 50%;
+$u-skeleton-avatar: false;
+$u-skeleton-avatar-size: 64rpx;
+$u-skeleton-avatar-shape: circle;
+$u-skeleton-animate: true;
+$u-skeleton-loading: true;
+$u-skeleton-bg-color: #f5f5f5;
+
+$u-stepper-min: 1;
+$u-stepper-max: 999;
+$u-stepper-step: 1;
+$u-stepper-integer: false;
+$u-stepper-disabled: false;
+$u-stepper-disabled-input: false;
+$u-stepper-disabled-minus: false;
+$u-stepper-disabled-plus: false;
+$u-stepper-input-width: 70rpx;
+$u-stepper-input-height: 52rpx;
+$u-stepper-color: #303133;
+$u-stepper-bg-color: #ffffff;
+$u-stepper-button-bg-color: #f5f5f5;
+$u-stepper-button-size: 40rpx;
+$u-stepper-size: 30rpx;
+$u-stepper-border-radius: 4rpx;
+$u-stepper-async-change: false;
+$u-stepper-name: '';
+
+$u-sticky-offset-top: 0;
+$u-sticky-z-index: 99;
+$u-sticky-enabled: true;
+$u-sticky-bg-color: #ffffff;
+$u-sticky-css-sticky: false;
+$u-sticky-h5-nav-height: 44px;
+
+$u-sticky-section-offset-top: 0;
+
+$u-swiper-item-height: 300rpx;
+
+$u-swipe-action-item-bg-color: #ffffff;
+$u-swipe-action-item-disabled: false;
+$u-swipe-action-item-auto-close: true;
+$u-swipe-action-item-index: 0;
+$u-swipe-action-item-threshold: 20;
+
+$u-tabs-box-padding: 30rpx;
+$u-tabs-box-bg-color: #ffffff;
+$u-tabs-box-radius: 12rpx;
+
+$u-tags-min-count: 0;
+$u-tags-max-count: 5;
+$u-tags-disabled: false;
+$u-tags-max: 5;
+$u-tags-type: primary;
+$u-tags-border-color: #2979FF;
+$u-tags-bg-color: #ffffff;
+$u-tags-color: #2979FF;
+$u-tags-size: medium;
+$u-tags-shape: square;
+$u-tags-text: 'tag';
+$u-tags-text-size: 28rpx;
+$u-tags-close-btn: false;
+$u-tags-close-color: #c8c9cc;
+$u-tags-disabled-color: #c8c9cc;
+
+$u-upload-max-count: 52;
+$u-upload-max-size: 10485760;
+$u-upload-deletable: true;
+$u-upload-max-duration: 60;
+$u-upload-compressed: true;
+$u-upload-count: 1;
+$u-upload-action: 'https://cdn.uviewui.com';
+
+$u-verification-code-seconds: 60;
+$u-verification-code-start-text: 'get code';
+$u-verification-code-change-text: 'resend after X seconds';
+$u-verification-code-end-text: 'resend';
+$u-verification-code-haptic-feedback: true;
+
+$u-waterfall-column: 2;
+$u-waterfall-column-width: 0;
+$u-waterfall-column-gap: 20rpx;
+$u-waterfall-padding: 0 20rpx;
+$u-waterfall-bg-color: #ffffff;
+$u-waterfall-item-bg-color: #f5f5f5;
+
+$u-box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+$u-box-shadow-light: 0 2rpx 12rpx rgba(0, 0, 0, 0.04);
+$u-box-shadow-dark: 0 8rpx 40rpx rgba(0, 0, 0, 0.1);
