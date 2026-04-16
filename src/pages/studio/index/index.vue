@@ -151,7 +151,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, reactive, computed, onLoad } from 'vue'
+import { ref, reactive, computed } from 'vue'
+import { onLoad } from '@dcloudio/uni-app'
 import { useUserStore } from '@/store/modules/user'
 import studioApi from '@/api/studio'
 import type { StudioInfo, Invitation } from '@/types'
